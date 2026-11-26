@@ -1,8 +1,5 @@
 # ICV Lab 11: CNN Feature Visualization & Parameter Audit
 
-**Student:** Ali Sher Ahmad  |  **Roll No:** FA23-BAI-032
-**Notebook:** `ICV_LAB11_032.ipynb`
-
 This notebook builds a small CNN feature-visualization pipeline by hand and audits the trainable parameters of two lightweight CNN architectures.
 
 ---
