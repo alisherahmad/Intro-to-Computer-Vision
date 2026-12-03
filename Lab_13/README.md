@@ -50,4 +50,4 @@ pip install torch torchvision pandas matplotlib tabulate
 ```
 
 ## Files
-- `Lab13_ViT_vs_CNN_Roll032.ipynb`: the full experiment with outputs, plots and a numerical check of the handwritten Part 2.
+- `ICV_LAB13_032.ipynb`: the full experiment with outputs, plots and a numerical check of the handwritten Part 2.
