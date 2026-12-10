@@ -1,0 +1,3 @@
+model,best val mAP50,epoch reaching 90% of best,val box-loss: mean |Δ|/loss (2nd half),val box-loss CV (2nd half),mean IoU of test TPs
+CNN,0.95849,6,0.030304392562150756,0.06300994343117294,0.9198059539037627
+RT-DETR,0.92273,31,0.018584172973795544,0.04113796469443446,0.9110264463263072
