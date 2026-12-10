@@ -2,7 +2,7 @@
 
 **Ali Sher Ahmad · FA23-BAI-032 · BS AI, COMSATS University Islamabad (Wah Campus)**
 
-Notebook: `ICV\\\_LABFINAL\\\_032.ipynb`
+Notebook: `ICV_LABFINAL_032.ipynb`
 
 ## 1\. Goal
 
